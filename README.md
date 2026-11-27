@@ -1,6 +1,6 @@
 # André Silva
 
-Software engineer in Lisbon. I build full-stack systems, mostly Java/Spring and React, and I have an MSc in Distributed Systems from Instituto Superior Técnico.
+Software engineer. I build full-stack systems, mostly Java/Spring and React, and I have an MSc in Distributed Systems from Instituto Superior Técnico.
 
 **Now**
 
