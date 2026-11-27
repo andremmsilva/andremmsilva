@@ -1,23 +1,18 @@
-# Hi there 👋  
+# André Silva
 
-I'm **André Silva**, a Computer Science student based in Lisbon, Portugal. 🚀  
+Software engineer in Lisbon. I build full-stack systems, mostly Java/Spring and React, and I have an MSc in Distributed Systems from Instituto Superior Técnico.
 
-## About Me  
-- 🎓 **Education**:  
-  - Bachelor’s Degree in Computer Science (LEIC) at IST-UL  
-  - Currently pursuing my Master’s in Computer Science (MSc) at IST-UL, specializing in **Distributed Systems**  
+**Now**
 
-- 🌐 **Involvement**:  
-  - Member and former IT Coordinator of the **Board of European Students of Technology** ([BEST](https://www.best.eu.org/index.jsp))
-  - Participated as a Mentor in the University's mentoring programme for new students ([NAPE](https://nape.tecnico.ulisboa.pt/en/mentorado/)).
+- Building and running the practice management system for 3DXI, a group of seven medical-imaging clinics: scheduling, rosters, pricing, patient reminders, a portal for 50+ partner clinics and a results portal for patients and doctors.
+- Tools for working with coding agents, like `nitpeek`, which lets you review what an agent changed, leave notes and hand them back.
 
-## What You'll Find Here  
-- 🌟 Projects showcasing my academic and professional journey in **Distributed Systems** and **Computer Science** as a whole.  
-- 🔧 Tools, scripts, and open-source contributions.
-- 📚 Resources and notes from my academic and personal studies.
+**Before**
 
----
+- MSc dissertation on fault analysis in saga-based microservices: a tool that derives failure scenarios from an application's code and tests and finds the ones that leave business data inconsistent, using genetic algorithms and reinforcement learning to find them with up to 72% fewer runs. Graded 19/20.
+- Patient portals and a C# dental odontogram module for Kiubo.
+- IT coordinator at BEST Lisbon, running a small team that built the event websites and internal tools.
 
-## Let’s Connect!  
-- 💼 [LinkedIn]((https://www.linkedin.com/in/andre-mm-silva/))  
-- 📧 Feel free to reach me at ([**andre.miguel.silva@tecnico.ulisboa.pt**](mailto://andre.miguel.silva@tecnico.ulisboa.pt))
+**Stack:** Java, Spring Boot, TypeScript, React, Next.js, PostgreSQL, Docker. Also Python, Go, C#.
+
+[LinkedIn](https://www.linkedin.com/in/andre-mm-silva)
